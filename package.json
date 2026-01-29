@@ -1,0 +1,14 @@
+{
+  "name": "copilot-custom-development-skills",
+  "version": "1.0.0",
+  "description": "This project serves as a companion to my upcoming blog post \"How to implement Claude-like Skills inside Microsoft Copilot\" on LogRocket's Blog.",
+  "main": "index.js",
+  "scripts": {
+    "start:react": "cd React && npm run dev",
+    "build:react": "cd React && npm run build",
+    "start:dotnet": "dotnet run --project Dotnet/HelloWorldApi.csproj"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
